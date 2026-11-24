@@ -1,7 +1,7 @@
 
 # Datenschutzerklärung – Tappele
 
-13. November 2026
+24. November 2026
 
 [English](PRIVACY.md)
 
@@ -49,7 +49,7 @@ Es gibt keine feste zeitliche Ablaufregel für lokale Checkpoints. Nach eindeuti
 
 ## 10. Support per E-Mail
 
-Bei Kontaktaufnahme bearbeitet Manuel von Allmen Absenderangaben, Nachricht und freiwillige Anhänge zur Beantwortung der Anfrage über Gmail (Google). Nur Manuel hat Zugang zum Supportpostfach. Bitte sende keine unnötigen Standort-, Gesundheits-, Kinder- oder FIT-Daten. Nachrichten bleiben so lange wie erforderlich gespeichert; das Postfach wird mindestens alle sechs Monate geprüft und nicht mehr benötigte Nachrichten werden gelöscht, sofern kein berechtigter Aufbewahrungsgrund besteht. Google nennt für Schweizer Verbraucherkonten grundsätzlich Google Ireland Limited (Irland); eine Verarbeitung insbesondere in den USA und weiteren Ländern ist möglich. Siehe [Google-Datenschutz](https://policies.google.com/privacy?hl=de) und [Übermittlungsrahmen](https://policies.google.com/privacy/frameworks?hl=de). Google beschreibt für internationale Übermittlungen unter anderem Angemessenheitsmechanismen, das Swiss–US Data Privacy Framework und Standardvertragsklauseln; deren Anwendung richtet sich nach der jeweiligen Übermittlung.
+Bei Kontaktaufnahme bearbeitet Manuel von Allmen Absenderangaben, Nachricht und freiwillige Anhänge im Postfach support@tappele.app zur Beantwortung der Anfrage. Das Postfach wird von Infomaniak Network SA (Genf, Schweiz) betrieben. Nur Manuel hat Zugang zum Supportpostfach. Bitte sende keine unnötigen Standort-, Gesundheits-, Kinder- oder FIT-Daten. Nachrichten bleiben so lange wie erforderlich gespeichert; das Postfach wird mindestens alle sechs Monate geprüft und nicht mehr benötigte Nachrichten werden gelöscht, sofern kein berechtigter Aufbewahrungsgrund besteht. Siehe [Infomaniak-Datenschutzerklärung](https://www.infomaniak.com/en/legal/confidentiality-policy) (englisch).
 
 ## 11. Hosting dieser Erklärung
 
@@ -61,4 +61,4 @@ Für Auskunft über durch uns bearbeitete Personendaten sowie gesetzlich vorgese
 
 ## 13. Änderungen und Stand
 
-Diese Erklärung wird bei wesentlichen Änderungen der beschriebenen Verarbeitung angepasst. Stand: 13. November 2026. Die jeweils aktuelle deutsche und englische Fassung findest du in diesem Verzeichnis.
+Diese Erklärung wird bei wesentlichen Änderungen der beschriebenen Verarbeitung angepasst. Stand: 24. November 2026. Die jeweils aktuelle deutsche und englische Fassung findest du in diesem Verzeichnis.

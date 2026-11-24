@@ -1,7 +1,7 @@
 
 # Privacy notice – Tappele
 
-13 November 2026
+24 November 2026
 
 [Deutsch](PRIVACY_DE.md)
 
@@ -49,7 +49,7 @@ Local checkpoints have no fixed expiry period. After confirmed native saving and
 
 ## 10. Email support
 
-When you contact support, Manuel von Allmen processes sender details, your message and voluntary attachments through Gmail (Google) to answer your request. Only Manuel has access to the support mailbox. Please do not send unnecessary location, health, child-related or FIT data. Messages are kept as needed; the mailbox is reviewed at least every six months and unneeded messages are deleted unless justified retention applies. Google generally identifies Google Ireland Limited (Ireland) for Swiss consumer accounts; processing may occur in the US and other countries. See [Google’s privacy policy](https://policies.google.com/privacy?hl=en) and [transfer frameworks](https://policies.google.com/privacy/frameworks?hl=en). Google describes adequacy mechanisms, the Swiss–US Data Privacy Framework and standard contractual clauses for international transfers; their application depends on the particular transfer.
+When you contact support, Manuel von Allmen processes sender details, your message and voluntary attachments in the mailbox support@tappele.app to answer your request. The mailbox is hosted by Infomaniak Network SA (Geneva, Switzerland). Only Manuel has access to the support mailbox. Please do not send unnecessary location, health, child-related or FIT data. Messages are kept as needed; the mailbox is reviewed at least every six months and unneeded messages are deleted unless justified retention applies. See [Infomaniak's privacy policy](https://www.infomaniak.com/en/legal/confidentiality-policy).
 
 ## 11. Hosting this notice
 
@@ -61,4 +61,4 @@ Contact [support@tappele.app](mailto:support@tappele.app) to request access to p
 
 ## 13. Changes and date
 
-This notice will be updated when the processing described materially changes. Date: 13 November 2026. The current German and English versions are available in this directory.
+This notice will be updated when the processing described materially changes. Date: 24 November 2026. The current German and English versions are available in this directory.
