@@ -1,7 +1,7 @@
 
 # Privacy notice – Tappele
 
-24 November 2026
+28 November 2026
 
 [Deutsch](PRIVACY_DE.md)
 
@@ -33,6 +33,8 @@ The app adds technical fields for segment history, mode sequence, UTC time origi
 
 Two checkpoints are written alternately to app storage, read back and checked for integrity. They include a local activity identifier, revision, timestamps, activity/save status, segment history, counters and mode totals. They do not contain a full raw GPS route or heart-rate history. The last selected mode and technical activity counters are stored separately. SHA-256 integrity checking is not encryption. Recovery displays a local partial record; it neither resumes the original native recording nor exports a FIT file from that record.
 
+From version 1.1, the app also keeps statistics in app storage. They include when counting started and, both in total since then and per day, the number of your walks, plus active time and distance for each mode. For the most recently counted walk they also include the local activity identifier, date and start time, active time and distance (also for each mode) and, where known, the total time including pauses. They further include technical counters, also for walks that were not counted. The statistics contain no location, no GPS route, no names and no heart-rate or calorie values. They stay on the watch; the app sends them neither to the developer nor to other services. Only walks whose saving is confirmed are counted, from the first start of version 1.1 at the earliest; earlier walks are not added. The statistics are likewise written alternately to two storage slots, read back and checked for integrity.
+
 ## 7. Garmin Connect and disclosure
 
 Using Garmin synchronization can transfer saved FIT activities, including the GPS route, native sensor data/metadata and our developer fields, to Garmin Connect. Garmin accounts, synchronization, sharing and other Garmin functions are subject to Garmin’s independent processing and settings. Local saving does not confirm synchronization. See the [Garmin Connect privacy policy](https://www.garmin.com/privacy/connect/). Deleting local checkpoints does not delete a Garmin Connect activity.
@@ -46,6 +48,8 @@ The reviewed app contains no direct HTTP transmission, proprietary cloud server,
 ## 9. Retention and deletion
 
 Local checkpoints have no fixed expiry period. After confirmed native saving and a verified completion record, the app attempts to delete both checkpoints and verifies deletion by reading back. Uncertainty, interruption or deletion errors can leave all or part of the data in place. Explicitly confirmed discarding requests deletion of the relevant local checkpoints and verifies their absence by reading back. Where a native recording is present, it must first be successfully discarded. Recovery discarding affects only the local checkpoints. Errors can leave data partly or wholly in place; deletion is not reported as complete until verified. “Later/Close” in recovery preserves existing data. Checkpoint deletion preserves the mode preference and counters. You manage saved FIT activities and synchronized data using Garmin’s functions. Complete erasure through uninstalling, from backups or system logs, or from physical flash remnants is not guaranteed.
+
+The following applies to the statistics from version 1.1: deleting checkpoints or discarding a recording does not delete them. The totals since the start and the details of the last walk have no fixed expiry period; the details of the last walk are replaced by those of the next counted walk. Daily values older than the current and the two preceding weeks are removed only when another walk is counted. Replaced or removed details can remain in the second storage slot until a later write. Version 1.1 has no function that lets you delete the statistics yourself; only if they can no longer be read does the app offer to delete them and start again, after you confirm. Deleting an activity in Garmin Connect does not change the statistics on the watch.
 
 ## 10. Email support
 
@@ -61,4 +65,4 @@ Contact [support@tappele.app](mailto:support@tappele.app) to request access to p
 
 ## 13. Changes and date
 
-This notice will be updated when the processing described materially changes. Date: 24 November 2026. The current German and English versions are available in this directory.
+This notice will be updated when the processing described materially changes. Date: 28 November 2026. The current German and English versions are available in this directory.

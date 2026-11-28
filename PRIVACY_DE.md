@@ -1,7 +1,7 @@
 
 # Datenschutzerklärung – Tappele
 
-24. November 2026
+28. November 2026
 
 [English](PRIVACY.md)
 
@@ -33,6 +33,8 @@ Die App ergänzt die native FIT-Aktivität um technische Felder zur Segmenthisto
 
 Im App-Speicher liegen zwei abwechselnd geschriebene, zurückgelesene und integritätsgeprüfte Checkpoints. Sie enthalten unter anderem eine lokale Aktivitätskennung, Revision, Zeitstempel, Zustands-/Speicherstatus, Segmenthistorie, Zähler und Modussummen. Sie enthalten keine vollständige GPS-Rohroute und keine Pulshistorie. Zusätzlich werden der zuletzt gewählte Modus und technische Aktivitätszähler gespeichert. Die SHA-256-Integritätsprüfung ist keine Verschlüsselung. Recovery zeigt einen lokalen Teilstand; sie setzt die ursprüngliche native Aufzeichnung nicht fort und exportiert daraus keine FIT-Datei.
 
+Ab Version 1.1 speichert die App zusätzlich eine Statistik im App-Speicher. Sie enthält den Beginn der Zählung und, insgesamt seit Beginn und je Tag, die Anzahl deiner Spaziergänge, ausserdem aktive Zeit und Distanz je Begleitart. Vom zuletzt gezählten Spaziergang speichert sie ausserdem die lokale Aktivitätskennung, Datum und Startzeit, aktive Zeit und Distanz (auch je Begleitart) und, soweit bekannt, die Gesamtzeit mit Pausen. Hinzu kommen technische Zähler, auch für nicht gezählte Spaziergänge. Die Statistik enthält keinen Standort, keine GPS-Strecke, keine Namen und keine Puls- oder Kalorienwerte. Sie bleibt auf der Uhr; die App überträgt sie weder an den Entwickler noch an andere Dienste. Gezählt werden nur Spaziergänge, deren Speichern bestätigt ist, frühestens ab dem ersten Start von Version 1.1; frühere Spaziergänge werden nicht nachgetragen. Auch die Statistik wird abwechselnd in zwei Speicherplätze geschrieben, zurückgelesen und auf Integrität geprüft.
+
 ## 7. Garmin Connect und Weitergabe
 
 Bei Verwendung der Garmin-Synchronisierung können gespeicherte FIT-Aktivitäten einschliesslich GPS-Strecke, nativer Sensor-/Metadaten und unserer Developer-Felder an Garmin Connect gelangen. Garmin-Konto-, Synchronisations-, Freigabe- und weitere Garmin-Funktionen unterliegen Garmins eigenständiger Verarbeitung und Einstellungen. Ein lokaler Speichervorgang bestätigt keine Synchronisierung. Hinweise dazu: [Garmin Connect Datenschutz](https://www.garmin.com/privacy/connect/). Unsere lokale Checkpoint-Löschung löscht keine Garmin-Connect-Aktivität.
@@ -46,6 +48,8 @@ Die geprüfte App enthält keine eigene HTTP-Übertragung, keinen eigenen Clouds
 ## 9. Speicherdauer und Löschmöglichkeiten
 
 Es gibt keine feste zeitliche Ablaufregel für lokale Checkpoints. Nach eindeutig bestätigtem nativem Speichern und einem verifizierten Abschlussnachweis versucht die App, beide Checkpoints mit Rücklesekontrolle zu löschen. Bei Unsicherheit, Unterbrechungen oder Löschfehlern können Daten ganz oder teilweise verbleiben. Ein ausdrücklich bestätigtes Verwerfen veranlasst die Löschung der zugehörigen lokalen Checkpoints und prüft deren Abwesenheit durch Rücklesen. Eine vorhandene native Aufzeichnung muss zuvor erfolgreich verworfen werden. Verwerfen in Recovery betrifft nur die lokalen Checkpoints. Bei Fehlern können Daten ganz oder teilweise verbleiben; vollständige Löschung wird erst nach Verifikation gemeldet. «Später/Schliessen» in Recovery erhält vorhandene Daten. Modusvorwahl und Zähler bleiben bei Checkpoint-Löschung bestehen. Gespeicherte FIT-Aktivitäten und synchronisierte Daten verwaltest du über Garmin. Für Deinstallation, Backups, Systemlogs oder physische Flashreste wird keine vollständige Löschung zugesichert.
+
+Für die Statistik ab Version 1.1 gilt: Das Löschen von Checkpoints und das Verwerfen einer Aufzeichnung löschen sie nicht. Die Summen seit Beginn und die Angaben zum letzten Spaziergang haben keine feste Ablauffrist; die Angaben zum letzten Spaziergang werden durch jene des nächsten gezählten ersetzt. Tageswerte, die älter sind als die laufende und die beiden vorangehenden Wochen, werden erst entfernt, wenn ein weiterer Spaziergang gezählt wird. Ersetzte oder entfernte Angaben können im zweiten Speicherplatz noch bis zu einem späteren Schreibvorgang vorhanden sein. Version 1.1 hat keine Funktion, mit der du die Statistik selbst löschen kannst; nur wenn sie nicht mehr lesbar ist, bietet die App an, sie nach deiner Bestätigung zu löschen und neu zu beginnen. Das Löschen einer Aktivität in Garmin Connect ändert die Statistik auf der Uhr nicht.
 
 ## 10. Support per E-Mail
 
@@ -61,4 +65,4 @@ Für Auskunft über durch uns bearbeitete Personendaten sowie gesetzlich vorgese
 
 ## 13. Änderungen und Stand
 
-Diese Erklärung wird bei wesentlichen Änderungen der beschriebenen Verarbeitung angepasst. Stand: 24. November 2026. Die jeweils aktuelle deutsche und englische Fassung findest du in diesem Verzeichnis.
+Diese Erklärung wird bei wesentlichen Änderungen der beschriebenen Verarbeitung angepasst. Stand: 28. November 2026. Die jeweils aktuelle deutsche und englische Fassung findest du in diesem Verzeichnis.
