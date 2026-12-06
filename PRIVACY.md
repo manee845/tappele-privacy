@@ -1,7 +1,7 @@
 
 # Privacy notice – Tappele
 
-28 November 2026
+6 December 2026
 
 [Deutsch](PRIVACY_DE.md)
 
@@ -49,7 +49,7 @@ The reviewed app contains no direct HTTP transmission, proprietary cloud server,
 
 Local checkpoints have no fixed expiry period. After confirmed native saving and a verified completion record, the app attempts to delete both checkpoints and verifies deletion by reading back. Uncertainty, interruption or deletion errors can leave all or part of the data in place. Explicitly confirmed discarding requests deletion of the relevant local checkpoints and verifies their absence by reading back. Where a native recording is present, it must first be successfully discarded. Recovery discarding affects only the local checkpoints. Errors can leave data partly or wholly in place; deletion is not reported as complete until verified. “Later/Close” in recovery preserves existing data. Checkpoint deletion preserves the mode preference and counters. You manage saved FIT activities and synchronized data using Garmin’s functions. Complete erasure through uninstalling, from backups or system logs, or from physical flash remnants is not guaranteed.
 
-The following applies to the statistics from version 1.1: deleting checkpoints or discarding a recording does not delete them. The totals since the start and the details of the last walk have no fixed expiry period; the details of the last walk are replaced by those of the next counted walk. Daily values older than the current and the two preceding weeks are removed only when another walk is counted. Replaced or removed details can remain in the second storage slot until a later write. Version 1.1 has no function that lets you delete the statistics yourself; only if they can no longer be read does the app offer to delete them and start again, after you confirm. Deleting an activity in Garmin Connect does not change the statistics on the watch.
+The following applies to the statistics from version 1.1: deleting checkpoints or discarding a recording does not delete them. The totals since the start and the details of the last walk have no fixed expiry period; the details of the last walk are replaced by those of the next counted walk. Daily values older than the current and the two preceding weeks are removed only when another walk is counted. Replaced or removed details can remain in the second storage slot until a later write. Versions 1.1 and 1.2 have no function that lets you delete the statistics yourself; only if they can no longer be read does the app offer to delete them and start again, after you confirm. Deleting an activity in Garmin Connect does not change the statistics on the watch.
 
 ## 10. Email support
 
@@ -65,4 +65,4 @@ Contact [support@tappele.app](mailto:support@tappele.app) to request access to p
 
 ## 13. Changes and date
 
-This notice will be updated when the processing described materially changes. Date: 28 November 2026. The current German and English versions are available in this directory.
+This notice will be updated when the processing described materially changes. Date: 6 December 2026. The current German and English versions are available in this directory.
