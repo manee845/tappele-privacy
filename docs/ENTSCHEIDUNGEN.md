@@ -9,8 +9,8 @@ Neueste zuerst (S-04). Kennung `PR-nnn` (Präfix von Manuel bestätigt, PR-001).
 - **Entscheider:** Manuel von Allmen (Auftrag aus der Website-Nachführung W-058); Umsetzung durch Claude.
 - **Entscheid:** In Abschnitt 9 (DE/EN) heisst es neu «Die Versionen 1.1, 1.2 und 1.3 haben keine Funktion, mit der du die Statistik selbst löschen kannst …» (EN: «Versions 1.1, 1.2 and 1.3 have no function …»). Stand-Datum 12. Dezember 2026. Sonst keine Änderung.
 - **Begründung:** Lesende Prüfung Garmin, Tag `1.3.0` gegen `1.2.0`: geändert nur die Touch-Bedienung (`Walking_DadDelegate.mc`, `Walking_DadModeDelegate.mc`) und ein Test; keine neue Zeichenkette oder Funktion zum Löschen; «Neu beginnen» bleibt nur bei unlesbarer Statistik (`Stat.restart`, Status `UNREADABLE`).
-- **Folge:** Website (`PrivacyDe.astro`, `PrivacyEn.astro`, `datenschutzStand`) zieht nach (W-011). Nicht auf einer echten Uhr geprüft. Push erst nach Manuels Ja.
-- **Status:** beschlossen; Wortlaut zur Freigabe vor dem Push.
+- **Folge:** Website (`PrivacyDe.astro`, `PrivacyEn.astro`, `datenschutzStand`) zieht nach (W-011). Nicht auf einer echten Uhr geprüft. Nach Manuels Ja am 2026-12-12 gepusht (`9f52484`).
+- **Status:** beschlossen; von Manuel zum Push freigegeben und veröffentlicht (2026-12-12).
 
 ---
 
