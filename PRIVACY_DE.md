@@ -1,7 +1,7 @@
 
 # Datenschutzerklärung – Tappele
 
-12. Dezember 2026
+18. Dezember 2026
 
 [English](PRIVACY.md)
 
@@ -27,7 +27,7 @@ Ausserhalb der Recovery-Ansicht aktiviert die App beim Öffnen kontinuierliche S
 
 ## 5. Eigene FIT-Developer-Felder
 
-Die App ergänzt die native FIT-Aktivität um technische Felder zur Segmenthistorie, Modusfolge, UTC-Zeitbasis, aktiven Dauer, Distanz und Datenqualität sowie Modussummen. Hinzu kommen sechs für die Zusammenfassung konfigurierte Kennzahlen: aktive Dauer und Distanz für Kinderwagen, Babytrage und Kind läuft selbst. Insgesamt sind zwölf SESSION-Felder und vier RECORD-Felder definiert, davon zehn technische Beiträge mit dem Label «Tappele intern». Diese technischen Daten bleiben Bestandteil der FIT-Datei. Die sechs Kennzahlen erscheinen in Garmin Connect. In Garmin Connect Mobile (iOS) können die technischen Zeilen zusätzlich sichtbar sein, obwohl sie nicht zur Anzeige vorgesehen sind; sie enthalten Zahlenwerte wie Segmentzahl, Zeit- und Distanzsummen und eine Zeitbasis, keine Namen.
+Die App ergänzt die native FIT-Aktivität um technische Felder zur Segmenthistorie, Modusfolge, UTC-Zeitbasis, aktiven Dauer, Distanz und Datenqualität sowie Modussummen. Hinzu kommen sechs für die Zusammenfassung konfigurierte Kennzahlen: aktive Dauer und Distanz für Kinderwagen, Babytrage und Kind läuft selbst. Insgesamt sind zwölf SESSION-Felder und vier RECORD-Felder definiert, davon zehn technische Beiträge mit dem Label «Tappele intern». Diese technischen Daten bleiben Bestandteil der FIT-Datei. Die sechs Kennzahlen erscheinen in Garmin Connect. In Garmin Connect Mobile (iOS) können die technischen Zeilen zusätzlich sichtbar sein, obwohl sie nicht zur Anzeige vorgesehen sind; sie enthalten Zahlenwerte wie Segmentzahl, Zeit- und Distanzsummen und eine Zeitbasis, keine Namen. Ab Version 1.5 schreibt die App die sechs Summenwerte in einem Anzeigeformat: aktive Zeit als Text (mm:ss oder hh:mm:ss) und Distanz in Kilometern. Der Inhalt ist unverändert; Aktivitäten früherer Versionen behalten ihre Werte in Sekunden und Metern.
 
 ## 6. Lokale Speicherung und Recovery
 
@@ -49,7 +49,7 @@ Die geprüfte App enthält keine eigene HTTP-Übertragung, keinen eigenen Clouds
 
 Es gibt keine feste zeitliche Ablaufregel für lokale Checkpoints. Nach eindeutig bestätigtem nativem Speichern und einem verifizierten Abschlussnachweis versucht die App, beide Checkpoints mit Rücklesekontrolle zu löschen. Bei Unsicherheit, Unterbrechungen oder Löschfehlern können Daten ganz oder teilweise verbleiben. Ein ausdrücklich bestätigtes Verwerfen veranlasst die Löschung der zugehörigen lokalen Checkpoints und prüft deren Abwesenheit durch Rücklesen. Eine vorhandene native Aufzeichnung muss zuvor erfolgreich verworfen werden. Verwerfen in Recovery betrifft nur die lokalen Checkpoints. Bei Fehlern können Daten ganz oder teilweise verbleiben; vollständige Löschung wird erst nach Verifikation gemeldet. «Später/Schliessen» in Recovery erhält vorhandene Daten. Modusvorwahl und Zähler bleiben bei Checkpoint-Löschung bestehen. Gespeicherte FIT-Aktivitäten und synchronisierte Daten verwaltest du über Garmin. Für Deinstallation, Backups, Systemlogs oder physische Flashreste wird keine vollständige Löschung zugesichert.
 
-Für die Statistik ab Version 1.1 gilt: Das Löschen von Checkpoints und das Verwerfen einer Aufzeichnung löschen sie nicht. Die Summen seit Beginn und die Angaben zum letzten Spaziergang haben keine feste Ablauffrist; die Angaben zum letzten Spaziergang werden durch jene des nächsten gezählten ersetzt. Tageswerte, die älter sind als die laufende und die beiden vorangehenden Wochen, werden erst entfernt, wenn ein weiterer Spaziergang gezählt wird. Ersetzte oder entfernte Angaben können im zweiten Speicherplatz noch bis zu einem späteren Schreibvorgang vorhanden sein. Die Versionen 1.1, 1.2 und 1.3 haben keine Funktion, mit der du die Statistik selbst löschen kannst; nur wenn sie nicht mehr lesbar ist, bietet die App an, sie nach deiner Bestätigung zu löschen und neu zu beginnen. Das Löschen einer Aktivität in Garmin Connect ändert die Statistik auf der Uhr nicht.
+Für die Statistik ab Version 1.1 gilt: Das Löschen von Checkpoints und das Verwerfen einer Aufzeichnung löschen sie nicht. Die Summen seit Beginn und die Angaben zum letzten Spaziergang haben keine feste Ablauffrist; die Angaben zum letzten Spaziergang werden durch jene des nächsten gezählten ersetzt. Tageswerte, die älter sind als die laufende und die beiden vorangehenden Wochen, werden erst entfernt, wenn ein weiterer Spaziergang gezählt wird. Ersetzte oder entfernte Angaben können im zweiten Speicherplatz noch bis zu einem späteren Schreibvorgang vorhanden sein. Die Versionen 1.1, 1.2, 1.3, 1.4 und 1.5 haben keine Funktion, mit der du die Statistik selbst löschen kannst; nur wenn sie nicht mehr lesbar ist, bietet die App an, sie nach deiner Bestätigung zu löschen und neu zu beginnen. Das Löschen einer Aktivität in Garmin Connect ändert die Statistik auf der Uhr nicht.
 
 ## 10. Support per E-Mail
 
@@ -65,4 +65,4 @@ Für Auskunft über durch uns bearbeitete Personendaten sowie gesetzlich vorgese
 
 ## 13. Änderungen und Stand
 
-Diese Erklärung wird bei wesentlichen Änderungen der beschriebenen Verarbeitung angepasst. Stand: 12. Dezember 2026. Die jeweils aktuelle deutsche und englische Fassung findest du in diesem Verzeichnis.
+Diese Erklärung wird bei wesentlichen Änderungen der beschriebenen Verarbeitung angepasst. Stand: 18. Dezember 2026. Die jeweils aktuelle deutsche und englische Fassung findest du in diesem Verzeichnis.
