@@ -10,7 +10,7 @@ Neueste zuerst (S-04). Kennung `PR-nnn` (Präfix von Manuel bestätigt, PR-001).
 - **Entscheid:** Abschnitt 9 (DE/EN) nennt neu die Versionen 1.1 bis 1.5 («Die Versionen 1.1, 1.2, 1.3, 1.4 und 1.5 haben keine Funktion …»). Abschnitt 5 (DE/EN) erhält am Ende einen Satz zum Anzeigeformat der sechs Summenwerte ab Version 1.5. Stand-Datum 18. Dezember 2026. Sonst keine Änderung.
 - **Begründung:** Lesende Prüfung im Slim-Repo (Tag `1.3.0` gegen `1.5.0`): Statistik und Speicher unverändert, «Neu beginnen» nur bei unlesbarer Statistik. Die FIT-Felder 72 bis 77 enthalten dieselben Daten wie 66 bis 71 (aktive Zeit und Distanz je Begleitart), nur im Anzeigeformat; keine neue Datenart, keine neue Berechtigung (Slim E-231).
 - **Folge:** Website zieht in eigenem Auftrag nach (W-011). Nicht auf einer echten Uhr und nicht in Garmin Connect geprüft (E-217 offen). Keine Rechtsprüfung.
-- **Status:** beschlossen; Commit lokal, Push nur nach Manuels Ja (G-05).
+- **Status:** beschlossen; nach Manuels Ja am 2026-12-18 gepusht (`50e6afe`).
 
 ---
 
